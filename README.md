@@ -31,6 +31,10 @@ GitHub's current instructions: https://docs.github.com/pages
 
 The form sends messages to sambuddha.ghosal@gmail.com through https://web3forms.com. The access key in `index.html` is public by design. To change the destination address, create a new key there and replace the old one.
 
+## Citation counts
+
+`.github/workflows/citations.yml` runs once a day. It reads Sam's public Google Scholar profile and saves the counts in `citations.json`, which the website loads on every visit. If Google refuses the request, the last good numbers stay and GitHub marks the run as failed under **Actions**. You can also edit `citations.json` by hand.
+
 ## Official logos
 
 The site uses its own icons until each organization approves its logo. When you have approval, put the file in a `logos` folder and add a line to `LOGOS` in `index.html`, for example `bayer:'logos/bayer.svg'`. It then replaces the icon everywhere that organization appears.
