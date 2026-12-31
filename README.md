@@ -40,3 +40,13 @@ All counts on the site come from `citations.json`. Update the numbers and the `c
 The site uses its own icons until each organization approves its logo. When you have approval, put the file in a `logos` folder and add a line to `LOGOS` in `index.html`, for example `bayer:'logos/bayer.svg'`. It then replaces the icon everywhere that organization appears.
 
 `logos/github.svg` and `logos/orcid.svg` come from GitHub's and ORCID's own published files. Both owners allow them as links to your own profile. Do not recolor or reshape them.
+
+## Map data
+
+The "Global cropland" picture on the home page uses real data, stored in `index.html` as `CROP` and `COAST`:
+
+- Cropland: MODIS Combined Annual Land Cover (IGBP), 2024, from NASA GIBS, https://earthdata.nasa.gov. Reduced to a 1 degree grid.
+- Yield: national cereal yields, 2024. Food and Agriculture Organization of the United Nations (2025), processed by Our World in Data, https://ourworldindata.org/grapher/cereal-yield (CC BY 4.0).
+- Coastlines: Natural Earth, public domain.
+
+Yields are national averages, so differences within a country do not show.
