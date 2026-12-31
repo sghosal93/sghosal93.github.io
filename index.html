@@ -158,7 +158,8 @@ nav a:hover{color:var(--ink);background:var(--lift)}nav a[aria-current]{color:va
 <style>
 footer{background:var(--mint);color:#04242a}footer .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(32px,7vw,100px);align-items:start}footer a{color:#04242a}footer a:hover{color:#000}footer :focus-visible{outline-color:#04242a}
 footer .m{font:700 clamp(19px,2.1vw,25px)/1.25 "Red Hat Display",sans-serif;overflow-wrap:anywhere}footer .l{display:grid;gap:16px;justify-items:start}footer .btn{border-color:#04242a;color:#04242a}footer .btn:hover{background:#a5ecd9}
-footer ul{list-style:none;margin:10px 0 0;padding:0;columns:2;column-gap:36px;font-weight:500}footer li{padding:6px 0}
+.pf{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}.pf a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px 0 11px;border-radius:8px;background:#f1fdf9;font-weight:500;text-decoration:none}.pf a:hover{text-decoration:underline}.pf img{width:24px;height:24px}.tm{font-size:13px}
+footer ul{list-style:none;margin:2px 0 0;padding:0;columns:2;column-gap:36px;font-weight:500}footer li{padding:6px 0}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}form label{display:grid;gap:6px;font-weight:600;font-size:16px;align-content:start}form .w{grid-column:1/-1}
 form input,form select,form textarea{width:100%;min-height:48px;padding:11px 14px;border:1.5px solid #04242a;border-radius:8px;background:#f1fdf9;color:#04242a;color-scheme:light;font:400 16px/1.5 "Red Hat Text",sans-serif}form textarea{min-height:150px;resize:vertical}
 form [aria-invalid=true]{border-color:#a3122a;box-shadow:0 0 0 1px #a3122a}form small{color:#8a0d22;font-size:15px;font-weight:500}form small:empty{display:none}
@@ -166,14 +167,14 @@ form .hp{position:absolute;left:-9999px}footer form .btn.go{background:#04242a;b
 form .end{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}form .end p{font-size:15px;flex:1 1 220px}#fs{font-weight:600}#fs:empty{display:none}
 @media(max-width:820px){footer .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
 </style>
-<footer class="band" id="contact"><div class="in"><div class="l"><h2>Get in touch</h2><p>I’m happy to talk about research collaborations, speaking, teaching and applied AI. Send a message here or email me directly.</p><a class="m" href="mailto:sambuddha.ghosal@gmail.com">sambuddha.ghosal@gmail.com</a><button class="btn" id="cp" type="button">Copy email address</button><ul><li><a href="https://linkedin.com/in/samghosal">LinkedIn</a></li><li><a href="https://scholar.google.com/citations?user=gsQYjWcAAAAJ&hl=en">Google Scholar</a></li><li><a href="https://github.com/sghosal93">GitHub, personal</a></li><li><a href="https://github.com/sghosal999">GitHub, Bayer</a></li><li><a href="https://orcid.org/0000-0001-9424-5655">ORCID</a></li><li><a href="https://www.researchgate.net/profile/Sambuddha-Ghosal">ResearchGate</a></li><li><a href="https://www.semanticscholar.org/author/Sambuddha-Ghosal/34892652">Semantic Scholar</a></li><li><a href="https://dblp.org/pid/173/5396.html">dblp</a></li><li><a href="https://www.media.mit.edu/people/sghosal/overview/">MIT Media Lab</a></li></ul></div>
-<form id="cf" action="https://formsubmit.co/sambuddha.ghosal@gmail.com" method="POST" novalidate aria-label="Contact form">
+<footer class="band" id="contact"><div class="in"><div class="l"><h2>Get in touch</h2><p>I’m happy to talk about research collaborations, speaking, teaching and applied AI. Send a message here or email me directly.</p><a class="m" href="mailto:sambuddha.ghosal@gmail.com">sambuddha.ghosal@gmail.com</a><button class="btn" id="cp" type="button">Copy email address</button><div class="pf"><a href="https://github.com/sghosal93"><img src="logos/github.svg" alt="">GitHub, personal</a><a href="https://github.com/sghosal999"><img src="logos/github.svg" alt="">GitHub, Bayer</a><a href="https://orcid.org/0000-0001-9424-5655"><img src="logos/orcid.svg" alt="ORCID iD">0000-0001-9424-5655</a></div><ul><li><a href="https://linkedin.com/in/samghosal">LinkedIn</a></li><li><a href="https://scholar.google.com/citations?user=gsQYjWcAAAAJ&hl=en">Google Scholar</a></li><li><a href="https://www.researchgate.net/profile/Sambuddha-Ghosal">ResearchGate</a></li><li><a href="https://www.semanticscholar.org/author/Sambuddha-Ghosal/34892652">Semantic Scholar</a></li><li><a href="https://dblp.org/pid/173/5396.html">dblp</a></li><li><a href="https://www.media.mit.edu/people/sghosal/overview/">MIT Media Lab</a></li></ul><p class="tm">The GitHub and ORCID marks belong to their owners and link to my profiles.</p></div>
+<form id="cf" action="https://api.web3forms.com/submit" method="POST" novalidate aria-label="Contact form">
 <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required maxlength="100"><small id="e-name"></small></label>
 <label for="f-email">Your email<input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200"><small id="e-email"></small></label>
 <label class="w" for="f-topic">What is it about?<select id="f-topic" name="topic"><option>Research collaboration</option><option>Speaking or teaching</option><option>Job or consulting opportunity</option><option>Question about a paper or code</option><option>Something else</option></select></label>
 <label class="w" for="f-msg">Message<textarea id="f-msg" name="message" required maxlength="5000"></textarea><small id="e-msg"></small></label>
-<label class="hp" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label><input type="hidden" name="_template" value="table"><input type="hidden" name="_subject" value="New message from your website">
-<div class="w end"><button class="btn go" id="f-go" type="submit">Send message</button><p>Messages reach my inbox through FormSubmit.</p></div><p class="w" id="fs" role="status" aria-live="polite"></p></form></div></footer>
+<label class="hp" aria-hidden="true">Leave this unticked<input type="checkbox" name="botcheck" tabindex="-1"></label><input type="hidden" name="access_key" value="a272d2df-bbed-4081-9f57-07e9bc1e4f4b"><input type="hidden" name="from_name" value="Website contact form"><input type="hidden" name="subject" value="New message from your website">
+<div class="w end"><button class="btn go" id="f-go" type="submit">Send message</button><p>Messages reach my inbox through Web3Forms.</p></div><p class="w" id="fs" role="status" aria-live="polite"></p></form></div></footer>
 
 <script>
 {
@@ -251,16 +252,16 @@ chips($('#tf'),['All types',...Object.values(T)],f=>{ty=f;list()});$('#q').oninp
 
 $('#cp').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('sambuddha.ghosal@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above to copy it'}setTimeout(()=>b.textContent='Copy email address',2200)};
 
-/* ---- Contact form: FormSubmit relays each message to Sam's inbox ---- */
+/* ---- Contact form: Web3Forms relays each message to Sam's inbox ---- */
 const f=$('#cf'),F={name:[$('#f-name'),$('#e-name'),'Enter your name.'],email:[$('#f-email'),$('#e-email'),'Enter an email address like name@example.com.'],msg:[$('#f-msg'),$('#e-msg'),'Write a message.']};
 const chk=([i,e,m])=>{const ok=i.value.trim()&&i.checkValidity();e.textContent=ok?'':m;i.setAttribute('aria-invalid',!ok);i.setAttribute('aria-describedby',e.id);return ok};
 Object.values(F).forEach(x=>x[0].addEventListener('input',()=>{if(x[1].textContent)chk(x)}));
 f.addEventListener('submit',async e=>{e.preventDefault();const bad=Object.values(F).filter(x=>!chk(x));if(bad.length){bad[0][0].focus();return}
- const d=Object.fromEntries(new FormData(f)),b=$('#f-go'),s=$('#fs');if(d._honey)return;d._subject=`Website message: ${d.topic}, from ${d.name}`;b.disabled=true;b.textContent='Sending';s.textContent='';
- try{const q=await fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}),j=await q.json();if(!q.ok||String(j.success)!=='true')throw Error(j.message);
+ const d=Object.fromEntries(new FormData(f)),b=$('#f-go'),s=$('#fs');if(d.botcheck)return;d.subject=`Website message: ${d.topic}, from ${d.name}`;b.disabled=true;b.textContent='Sending';s.textContent='';
+ try{const q=await fetch(f.getAttribute('action'),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}),j=await q.json();if(!q.ok||String(j.success)!=='true')throw Error(j.message);
   f.reset();s.textContent=`Message sent. Thank you, ${d.name}. I’ll reply to ${d.email}.`}
- catch(x){const a=document.createElement('a'),n=/activat/i.test(x.message);a.href='mailto:sambuddha.ghosal@gmail.com?subject='+encodeURIComponent(d._subject)+'&body='+encodeURIComponent(d.message);a.textContent='Send it from your email app';
-  s.replaceChildren(n?'This form is waiting for a one-time confirmation, so your message is on hold. ':'Your message wasn’t sent, but it’s still here. Try again, or: ',a)}
+ catch{const a=document.createElement('a');a.href='mailto:sambuddha.ghosal@gmail.com?subject='+encodeURIComponent(d.subject)+'&body='+encodeURIComponent(d.message);a.textContent='Send it from your email app';
+  s.replaceChildren('Your message wasn’t sent, but it’s still here. Try again, or: ',a)}
  b.disabled=false;b.textContent='Send message'});
 
 /* ---- Hero: one cloud of points, three pictures ---- */

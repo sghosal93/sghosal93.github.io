@@ -29,8 +29,10 @@ GitHub's current instructions: https://docs.github.com/pages
 
 ## Contact form
 
-The form sends messages to sambuddha.ghosal@gmail.com through https://formsubmit.co. The first message from a new web address triggers a confirmation email. Click the link in it once. Do this again after moving to samghosal.com.
+The form sends messages to sambuddha.ghosal@gmail.com through https://web3forms.com. The access key in `index.html` is public by design. To change the destination address, create a new key there and replace the old one.
 
 ## Official logos
 
 The site uses its own icons until each organization approves its logo. When you have approval, put the file in a `logos` folder and add a line to `LOGOS` in `index.html`, for example `bayer:'logos/bayer.svg'`. It then replaces the icon everywhere that organization appears.
+
+`logos/github.svg` and `logos/orcid.svg` come from GitHub's and ORCID's own published files. Both owners allow them as links to your own profile. Do not recolor or reshape them.
