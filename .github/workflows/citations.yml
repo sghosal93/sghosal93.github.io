@@ -11,11 +11,18 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # Plain git, because actions/checkout failed on this repository's SHA-256 format
+      - run: |
+          git config --global credential.helper '!f() { echo username=x-access-token; echo "password=$TOKEN"; }; f'
+          git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY" .
+        env:
+          TOKEN: ${{ github.token }}
       - run: python3 scripts/update_citations.py
       - run: |
           git diff --quiet citations.json && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update citation counts" citations.json
-          git pull --rebase && git push
+          git push
+        env:
+          TOKEN: ${{ github.token }}
