@@ -41,6 +41,8 @@ The site uses its own icons until each organization approves its logo. When you 
 
 `logos/github.svg` and `logos/orcid.svg` come from GitHub's and ORCID's own published files. Both owners allow them as links to your own profile. Do not recolor or reshape them.
 
+`logos/iowastate.png` is the Iowa State University wordmark. The university approved it in December 2026 for the Iowa State section of the Projects page. Ask again before using it anywhere else. Keep it at least 0.17 inches tall in its own color, with clear space of twice that height on every side.
+
 ## Map data
 
 The "Global cropland" picture on the home page uses real data, stored in `index.html` as `CROP` and `COAST`:
