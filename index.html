@@ -259,7 +259,8 @@ f.addEventListener('submit',async e=>{e.preventDefault();const bad=Object.values
  const d=Object.fromEntries(new FormData(f)),b=$('#f-go'),s=$('#fs');if(d._honey)return;d._subject=`Website message: ${d.topic}, from ${d.name}`;b.disabled=true;b.textContent='Sending';s.textContent='';
  try{const q=await fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}),j=await q.json();if(!q.ok||String(j.success)!=='true')throw Error(j.message);
   f.reset();s.textContent=`Message sent. Thank you, ${d.name}. I’ll reply to ${d.email}.`}
- catch{s.textContent='Your message wasn’t sent. It’s still here, so try again, or email sambuddha.ghosal@gmail.com.'}
+ catch(x){const a=document.createElement('a'),n=/activat/i.test(x.message);a.href='mailto:sambuddha.ghosal@gmail.com?subject='+encodeURIComponent(d._subject)+'&body='+encodeURIComponent(d.message);a.textContent='Send it from your email app';
+  s.replaceChildren(n?'This form is waiting for a one-time confirmation, so your message is on hold. ':'Your message wasn’t sent, but it’s still here. Try again, or: ',a)}
  b.disabled=false;b.textContent='Send message'});
 
 /* ---- Hero: one cloud of points, three pictures ---- */
