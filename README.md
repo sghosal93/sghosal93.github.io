@@ -26,3 +26,11 @@ GitHub's current instructions: https://docs.github.com/pages
 - Everything else is ordinary text in `index.html`.
 - To update the resume, replace `Sambuddha_Ghosal_Resume.pdf` and keep the same file name.
 - `og.png` is the picture shown when the link is shared.
+
+## Contact form
+
+The form sends messages to sambuddha.ghosal@gmail.com through https://formsubmit.co. The first message from a new web address triggers a confirmation email. Click the link in it once. Do this again after moving to samghosal.com.
+
+## Official logos
+
+The site uses its own icons until each organization approves its logo. When you have approval, put the file in a `logos` folder and add a line to `LOGOS` in `index.html`, for example `bayer:'logos/bayer.svg'`. It then replaces the icon everywhere that organization appears.
