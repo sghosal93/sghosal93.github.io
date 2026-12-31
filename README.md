@@ -33,7 +33,7 @@ The form sends messages to sambuddha.ghosal@gmail.com through https://web3forms.
 
 ## Citation counts
 
-`.github/workflows/citations.yml` runs once a day. It reads Sam's public Google Scholar profile and saves the counts in `citations.json`, which the website loads on every visit. If Google refuses the request, the last good numbers stay and GitHub marks the run as failed under **Actions**. You can also edit `citations.json` by hand.
+All counts on the site come from `citations.json`. Update the numbers and the `checked` date there, and every page follows. `pnas` is the 2018 PNAS paper and `sorghum` is the 2019 Plant Phenomics paper. Google Scholar refuses automatic requests from GitHub, so this is done by hand.
 
 ## Official logos
 
