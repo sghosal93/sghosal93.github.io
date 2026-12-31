@@ -1,1 +1,28 @@
-# sghosal93.github.io
+# Sam Ghosal
+
+Personal website of Sambuddha (Sam) Ghosal. It is plain HTML with no build step.
+
+## Put it online with GitHub Pages
+
+1. On GitHub, signed in as `sghosal93`, create a public repository named `sghosal93.github.io`.
+2. Choose **Add file > Upload files** and upload everything in this folder.
+3. Open **Settings > Pages**. Set the source to **Deploy from a branch**, then `main` and `/ (root)`.
+
+The site will be at https://sghosal93.github.io.
+
+## Connect samghosal.com later
+
+1. Buy the domain from any registrar.
+2. In its DNS settings, add four `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153.
+3. Add a `CNAME` record for `www` that points to `sghosal93.github.io`.
+4. In **Settings > Pages**, enter `samghosal.com` as the custom domain. Turn on **Enforce HTTPS** once GitHub allows it.
+5. In `index.html`, replace `https://sghosal93.github.io` with `https://samghosal.com`.
+
+GitHub's current instructions: https://docs.github.com/pages
+
+## Update the content
+
+- Projects are in the list named `P` in `index.html`. Publications are in the list named `B`. Copy a line and change it.
+- Everything else is ordinary text in `index.html`.
+- To update the resume, replace `Sambuddha_Ghosal_Resume.pdf` and keep the same file name.
+- `og.png` is the picture shown when the link is shared.
